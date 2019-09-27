@@ -1,4 +1,3 @@
-# styled-tidy
 Tidy is a lightweight set of utilities for writing clean styled-components syntax.
 
  + [Matchers](https://github.com/dw2/styled-tidy/wiki/Matchers)
