@@ -20,3 +20,17 @@ const Test = styled.div`
   color: ${transparentize('rgba(0, 0, 0, 0.7)', 0.4)};
 `;
 ```
+
+### Flex
+```
+const Test = styled.div`
+  ${flex('row', 'center', 'flex-start')}
+`;
+```
+
+### Grid
+```
+const Test = styled.div`
+  ${grid(4, 10, 20)}
+`;
+```
