@@ -21,14 +21,14 @@ const Test = styled.div`
 `;
 ```
 
-### Flex
+### flex
 ```
 const Test = styled.div`
   ${flex('row', 'center', 'flex-start')}
 `;
 ```
 
-### Grid
+### grid
 ```
 const Test = styled.div`
   ${grid(4, 10, 20)}
