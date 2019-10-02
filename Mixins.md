@@ -61,7 +61,7 @@ const Test = styled.div`
 `;
 ```
 Also works the same as normal CSS shorthand (border, margin, and padding)
-```
+```javascript
 const Test = styled.div`
   ${position('fixed', 0)}
 `;
