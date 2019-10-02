@@ -1,21 +1,27 @@
 ### is
-Add conditional properties given the name of a true boolean prop.
+Add conditional properties matching a given prop name and optional value. If the second param is not given, the prop is treated like a boolean.
 ```javascript
 const Test = styled.div`
   ${is('enabled')`
     color: green;
   `}
+  ${is('size', 'big')`
+    font-size: 20px;
+  `}
 `;
-const Example = () => <Test enabled>test</Test>;
+const Example = () => <Test enabled size="big">test</Test>;
 ```
 
 ### isnt
-Add conditional properties given the name of a false boolean prop.
+Add conditional properties not matching a given prop name and optional value. If the second param is not given, the prop is treated like a boolean.
 ```javascript
 const Test = styled.div`
   ${isnt('enabled')`color: green`};
+  ${isnt('size', 'big')`
+    font-size: 16px;
+  `}
 `;
-const Example = () => <Test>test</Test>;
+const Example = () => <Test size="small">test</Test>;
 ```
 
 ### isAny
