@@ -1,6 +1,6 @@
 ### is
 Add conditional properties given the name of a true boolean prop.
-```
+```javascript
 const Test = styled.div`
   ${is('enabled')`
     color: green;
@@ -11,7 +11,7 @@ const Example = () => <Test enabled>test</Test>;
 
 ### isnt
 Add conditional properties given the name of a false boolean prop.
-```
+```javascript
 const Test = styled.div`
   ${isnt('enabled')`color: green`};
 `;
@@ -20,7 +20,7 @@ const Example = () => <Test>test</Test>;
 
 ### isAny
 Add conditional properties when a prop matches a value in a given array.
-```
+```javascript
 const Test = styled.div`
   ${isAny('size', ['small', 'medium'])`color: green`};
 `;
@@ -29,7 +29,7 @@ const Example = () => <Test size="small">test</Test>;
 
 ### isntAny
 Add conditional properties when a prop is not within a given array.
-```
+```javascript
 const Test = styled.div`
   ${isntAny('size', ['small', 'medium'])`color: green`};
 `;
@@ -38,7 +38,7 @@ const Example = () => <Test size="large">test</Test>;
 
 ### value
 Apply the value of a given prop name to a property.
-```
+```javascript
 const Test = styled.div`
   width: ${value('size')};
 `;
@@ -47,7 +47,7 @@ const Example = () => <Test size="4rem">test</Test>;
 
 ### swap
 A quick way to apply values for both the true and false condition of a boolean prop.
-```
+```javascript
 const Test = styled.div`
   color: ${swap('enabled', 'green', 'red')};
 `;
@@ -56,7 +56,7 @@ const Example = () => <Test enabled>test</Test>;
 
 ### choose
 Map the potential values of a given prop to CSS properties.
-```
+```javascript
 const sizes = {
   small: '10px',
   medium: '20px',
@@ -70,7 +70,7 @@ const Example = () => <Test size="medium">test</Test>;
 
 ### over
 Conditionally render properties when  prop is greater than then given value.
-```
+```javascript
 const Test = styled.div`
   ${over('amount', 10)`color: green`};
 `;
@@ -79,7 +79,7 @@ const Example = () => <Test amount={11}>test</Test>;
 
 ### under
 Conditionally render properties when  prop is less than then given value.
-```
+```javascript
 const Test = styled.div`
   ${under('amount', 10)`color: green`};
 `;
