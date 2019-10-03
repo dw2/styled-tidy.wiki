@@ -91,3 +91,12 @@ const Test = styled.div`
 `;
 const Example = () => <Test amount={9}>test</Test>;
 ```
+
+### between
+Conditionally render properties when  prop is between two values.
+```javascript
+const Test = styled.div`
+  ${between('amount', 5, 10)`color: green`};
+`;
+const Example = () => <Test amount={7}>test</Test>;
+```
