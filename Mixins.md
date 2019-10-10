@@ -44,8 +44,11 @@ Save a few lines with the most common grid configuration
 + grid-col-gap [string or number (converted to rems)]
 + grid-row-gap [optional string or number (converted to rems), defaults to the given column gap]
 ```javascript
-const Test = styled.div`
-  ${grid(4, 8, '1rem')}
+const TestNumbers = styled.div`
+  ${grid(4, 8, 16)}
+`;
+const TestStrings = styled.div`
+  ${grid(4, '8px', '16px')}
 `;
 ```
 
@@ -56,8 +59,11 @@ const Test = styled.div`
 + bottom [optional string or number (converted to rems), defaults to top]
 + left [optional string or number (converted to rems), defaults to right or top]
 ```javascript
-const Test = styled.div`
-  ${position('absolute', 0, '1rem', '2rem', '3rem')}
+const TestNumbers = styled.div`
+  ${position('absolute', 0, 16, 32, 48)}
+`;
+const TestStrings = styled.div`
+  ${position('absolute', '0', '16px', '32px', '48px')}
 `;
 ```
 Also works the same as normal CSS shorthand (border, margin, and padding)
