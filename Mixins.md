@@ -66,7 +66,7 @@ const TestStrings = styled.div`
   ${position('absolute', '0', '16px', '32px', '48px')}
 `;
 ```
-Also works the same as normal CSS shorthand (border, margin, and padding)
+Also works the same as normal CSS shorthand (the same order as border, margin, and padding)
 ```javascript
 const Test = styled.div`
   ${position('fixed', 0)}
