@@ -68,16 +68,16 @@ const TestStrings = styled.div`
 ```
 Also works the same as normal CSS shorthand (the same order as border, margin, and padding)
 ```javascript
+// top/bottom/left/right 16
 const TestAll = styled.div`
-  // top/bottom/left/right 16
   ${position('fixed', 16)}
 `;
+// top/bottom 0, left/right 16
 const TestXY = styled.div`
-  // top/bottom 0, left/right 16
   ${position('fixed', 0, 16)}
 `;
+// top 0, left/right 16, bottom 32
 const TestShort = styled.div`
-  // top 0, left/right 16, bottom 32
   ${position('fixed', 0, 16, 32)}
 `;
 ```
