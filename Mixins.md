@@ -44,11 +44,20 @@ Save a few lines with the most common grid configuration
 + grid-col-gap [string or number (converted to rems)]
 + grid-row-gap [optional string or number (converted to rems), defaults to the given column gap]
 ```javascript
+// grid-columns repeat(4, 1fr), grid-col-gap 0.5rem, grid-row-gap 1rem
 const TestNumbers = styled.div`
   ${grid(4, 8, 16)}
 `;
+// grid-columns repeat(3, 1fr), grid-col-gap 8px, grid-row-gap 16px
 const TestStrings = styled.div`
-  ${grid(4, '8px', '16px')}
+  ${grid(3, '8px', '16px')}
+`;
+```
+Sets row gap the same as colgap when only two params are given
+```javascript
+// grid-columns repeat(5, 1fr), grid-col-gap 1rem, grid-row-gap 1rem
+const TestAll = styled.div`
+  ${grid(5, 16)}
 `;
 ```
 
